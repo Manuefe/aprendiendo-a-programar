@@ -1,0 +1,18 @@
+*{
+    margin: 0px; 
+    padding: 0px;
+}
+
+body
+{
+    background-color: red;
+    text-align: center;
+
+}
+h1{
+    font-size: 20px;
+}
+.soyh2{
+    color: blue;
+    font-size: 50px;
+}
