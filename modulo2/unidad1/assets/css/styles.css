@@ -9,10 +9,28 @@ body
     text-align: center;
 
 }
-h1{
-    font-size: 20px;
+/*h1{
+    font-size: 20px;*/
 }
 .soyh2{
     color: blue;
     font-size: 50px;
+}
+
+.title{
+    color: rgb(95, 27, 154);
+    font-size: 41px;
+    font-family: arial, Helvetica, sans-serif;
+}
+
+/* #principal{
+    color: rgb(170, 159, 87);
+    font-size: 80px;
+}*/
+h6{
+    font-size: 200px;
+}
+/*#el6{
+    color: rgb(199, 19, 28);
+    font-size: 150px;
 }
